@@ -10,9 +10,13 @@ its own content.
 
 ![Home page](docs/pocetna.jpg)
 
-| Legislation with PDF preview and download | Phone |
-| --- | --- |
-| ![Legislation](docs/regulativa.png) | <img src="docs/telefon.jpg" alt="Home page on a phone" width="260"> |
+**Legislation** — document cards with an in-page PDF preview and download
+
+![Legislation](docs/regulativa.png)
+
+**On a phone**
+
+<img src="docs/telefon.jpg" alt="Home page with the latest news on a phone" width="320">
 
 ## What it does
 
